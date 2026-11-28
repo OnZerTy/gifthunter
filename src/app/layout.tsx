@@ -4,6 +4,7 @@ import "./globals.css";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { AlertWatcher } from "@/components/AlertWatcher";
+import { CloudSync } from "@/components/CloudSync";
 import { DemoBanner } from "@/components/DemoBanner";
 import { countCatalog } from "@/lib/repo";
 
@@ -34,6 +35,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         {demo && <DemoBanner />}
         <Header />
         <AlertWatcher />
+        <CloudSync />
         <main id="contenu" className="flex-1">{children}</main>
         <Footer />
       </body>

@@ -2,8 +2,9 @@
 import { useSyncExternalStore } from "react";
 
 /**
- * Données personnelles stockées UNIQUEMENT dans le navigateur (localStorage) :
- * favoris, historique, alertes. Rien n'est envoyé au serveur sans action explicite.
+ * Données personnelles : favoris, historique, alertes, listes cadeaux.
+ * Toujours conservées dans le navigateur (localStorage). Si l'utilisateur est connecté à son compte,
+ * CloudSync (src/components/CloudSync.tsx) les sauvegarde aussi sur le serveur et les synchronise.
  */
 export interface FavoriteItem { id: string; addedAt: string; priceAtAdd: number }
 export interface HistoryItem { id: string; viewedAt: string }
@@ -30,10 +31,15 @@ export interface ListItem {
 export interface GiftList { id: string; name: string; emoji: string; createdAt: string; items: ListItem[] }
 
 type Keys = { favorites: FavoriteItem[]; history: HistoryItem[]; alerts: AlertItem[]; lists: GiftList[] };
+/** Ensemble des données personnelles, tel qu'il est sauvegardé dans le compte. */
+export type UserData = Keys;
+export const DATA_KEYS: (keyof Keys)[] = ["lists", "favorites", "history", "alerts"];
 const PREFIX = "gifthunter:";
 const EMPTY: never[] = [];
 const cache = new Map<string, { raw: string | null; value: unknown }>();
 const listeners = new Set<() => void>();
+/** Écouteurs des modifications faites par l'utilisateur (pas celles venant du serveur). */
+const changeListeners = new Set<() => void>();
 
 function read<K extends keyof Keys>(key: K): Keys[K] {
   if (typeof window === "undefined") return EMPTY as Keys[K];
@@ -50,8 +56,29 @@ function read<K extends keyof Keys>(key: K): Keys[K] {
   return value;
 }
 
-export function write<K extends keyof Keys>(key: K, value: Keys[K]) {
+export function write<K extends keyof Keys>(key: K, value: Keys[K], { fromServer = false } = {}) {
   window.localStorage.setItem(PREFIX + key, JSON.stringify(value));
+  listeners.forEach((l) => l());
+  if (!fromServer) changeListeners.forEach((l) => l());
+}
+
+export function onLocalChange(cb: () => void): () => void {
+  changeListeners.add(cb);
+  return () => changeListeners.delete(cb);
+}
+
+export function readAll(): UserData {
+  return { lists: read("lists"), favorites: read("favorites"), history: read("history"), alerts: read("alerts") };
+}
+
+/** Remplace les données locales par celles du compte (sans déclencher de nouvel envoi). */
+export function applyAll(data: UserData) {
+  for (const k of DATA_KEYS) write(k, (data[k] ?? []) as never, { fromServer: true });
+}
+
+/** Efface les données personnelles de ce navigateur (déconnexion, suppression du compte). */
+export function clearAll() {
+  for (const k of DATA_KEYS) window.localStorage.removeItem(PREFIX + k);
   listeners.forEach((l) => l());
 }
 
