@@ -23,8 +23,6 @@ services:
       # —— Comptes utilisateurs (voir AUTH.md) ——
       - key: BETTER_AUTH_SECRET
         generateValue: true
-      - key: BETTER_AUTH_URL
-        sync: false # même valeur que NEXT_PUBLIC_SITE_URL
       - key: TURSO_DATABASE_URL
         sync: false # libsql://….turso.io : indispensable pour ne pas perdre les comptes
       - key: TURSO_AUTH_TOKEN
