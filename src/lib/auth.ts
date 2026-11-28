@@ -65,6 +65,11 @@ const options = {
       "/delete-user": { window: 60, max: 3 },
     },
   },
+  advanced: {
+    // Derrière le proxy de Render (Cloudflare), l'adresse du visiteur arrive dans ces en-têtes :
+    // indispensable pour limiter les tentatives par visiteur et non pour tout le monde à la fois.
+    ipAddress: { ipAddressHeaders: ["cf-connecting-ip", "x-forwarded-for"] },
+  },
   plugins: [nextCookies()],
 } satisfies BetterAuthOptions;
 

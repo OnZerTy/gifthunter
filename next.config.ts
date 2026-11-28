@@ -5,6 +5,9 @@ const nextConfig: NextConfig = {
   images: {
     // Les images produits proviennent des CDN des marchands (flux d'affiliation / API).
     remotePatterns: [{ protocol: "https", hostname: "**" }],
+    // Les images sont chargées directement depuis les CDN par le navigateur : le serveur ne sert pas
+    // de relais vers n'importe quel site (et certains CDN refusent les serveurs d'hébergement, ex. Wikimedia).
+    unoptimized: true,
   },
   turbopack: {
     rules: {
