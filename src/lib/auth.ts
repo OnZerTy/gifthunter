@@ -24,8 +24,9 @@ function authSecret(): string {
 
 const options = {
   appName: "GiftHunter",
-  // Sur Render, RENDER_EXTERNAL_URL (adresse publique du service) est fournie automatiquement.
-  baseURL: process.env.BETTER_AUTH_URL || process.env.NEXT_PUBLIC_SITE_URL || process.env.RENDER_EXTERNAL_URL || "http://localhost:3000",
+  // Sur Render, RENDER_EXTERNAL_URL (adresse publique exacte du service) est fournie automatiquement.
+  baseURL: process.env.BETTER_AUTH_URL || process.env.RENDER_EXTERNAL_URL || process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000",
+  trustedOrigins: [process.env.RENDER_EXTERNAL_URL, process.env.NEXT_PUBLIC_SITE_URL, process.env.BETTER_AUTH_URL].filter((x): x is string => !!x),
   secret: authSecret(),
   database: { dialect: new LibsqlDialect(getUserDb()), type: "sqlite" },
   emailAndPassword: {
