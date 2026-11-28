@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #1c1433;
+  --color-brand-50: #f6f2ff;
+  --color-brand-100: #ede5ff;
+  --color-brand-200: #dccdff;
+  --color-brand-300: #c2a5ff;
+  --color-brand-400: #a374ff;
+  --color-brand-500: #8b47ff;
+  --color-brand-600: #7a25f5;
+  --color-brand-700: #6516d6;
+  --color-brand-800: #4f12a8;
+  --color-brand-900: #36107a;
+  --color-brand-950: #1f0a4a;
+  --color-rose-brand: #ff3d9a;
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --shadow-card: 0 1px 2px rgb(31 10 74 / 0.04), 0 8px 24px -12px rgb(31 10 74 / 0.12);
+  --shadow-card-hover: 0 2px 4px rgb(31 10 74 / 0.06), 0 18px 40px -16px rgb(79 18 168 / 0.28);
+  --animate-fade-up: fade-up 0.45s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  --animate-shimmer: shimmer 1.4s linear infinite;
+}
+
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes shimmer {
+  from { background-position: -400px 0; }
+  to { background-position: 400px 0; }
+}
+
+html { scroll-behavior: smooth; }
+body {
+  background: #f7f6fb;
+  color: var(--color-ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+.bg-hero {
+  background:
+    radial-gradient(1200px 500px at 85% -10%, rgb(255 61 154 / 0.35), transparent 60%),
+    radial-gradient(900px 500px at 0% 110%, rgb(139 71 255 / 0.45), transparent 60%),
+    linear-gradient(135deg, #1f0a4a 0%, #36107a 55%, #4f12a8 100%);
+}
+.text-gradient {
+  background: linear-gradient(90deg, #c2a5ff, #ff7cc0);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.skeleton {
+  background: linear-gradient(90deg, #eeeaf7 0px, #f7f4fd 160px, #eeeaf7 320px);
+  background-size: 800px 100%;
+  animation: var(--animate-shimmer);
+}
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { scrollbar-width: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}

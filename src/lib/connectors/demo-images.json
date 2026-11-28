@@ -1,0 +1,863 @@
+{
+  "Casque Bluetooth à réduction de bruit": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Bose_QuietComfort_35_II_Wireless_Headphones.jpg",
+    "creator": "Carsonjp21",
+    "license": "BY-SA 4.0",
+    "source": "wikimedia",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=77365936"
+  },
+  "Écouteurs sans fil True Wireless": {
+    "url": "https://live.staticflickr.com/65535/51548822927_f0aca0647b_b.jpg",
+    "creator": "Fairphone",
+    "license": "BY-SA 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/60295192@N08/51548822927"
+  },
+  "Enceinte Bluetooth étanche": {
+    "url": "https://live.staticflickr.com/4010/4526603240_3e8ef506d5_b.jpg",
+    "creator": "osde8info",
+    "license": "BY-SA 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/8764442@N07/4526603240"
+  },
+  "Montre connectée sport": {
+    "url": "https://live.staticflickr.com/3790/13467474815_be54810773_b.jpg",
+    "creator": "Janitors",
+    "license": "BY 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/65265630@N03/13467474815"
+  },
+  "Bracelet d'activité": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Fitbit_Alta_HR.jpg",
+    "creator": "PamD",
+    "license": "BY-SA 4.0",
+    "source": "wikimedia",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=65530765"
+  },
+  "Liseuse numérique 6 pouces": {
+    "url": "https://live.staticflickr.com/2770/4505413539_7b338e217e_b.jpg",
+    "creator": "jblyberg",
+    "license": "BY 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/36813960@N00/4505413539"
+  },
+  "Batterie externe 20 000 mAh": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Portable_power_bank.jpg",
+    "creator": "Santeri Viinamäki",
+    "license": "BY-SA 4.0",
+    "source": "wikimedia",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=54674705"
+  },
+  "Chargeur sans fil 3-en-1": {
+    "url": "https://live.staticflickr.com/65535/51640374613_15e331cf01_b.jpg",
+    "creator": "TheBetterDay",
+    "license": "BY-ND 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/94977883@N08/51640374613"
+  },
+  "Projecteur vidéo portable": {
+    "url": "https://live.staticflickr.com/5558/15022214708_8f5f188b67.jpg",
+    "creator": "syed_ikhwan",
+    "license": "BY 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/58963790@N00/15022214708"
+  },
+  "Appareil photo instantané": {
+    "url": "https://live.staticflickr.com/152/429058439_9a36422a6e_b.jpg",
+    "creator": "SqueakyMarmot",
+    "license": "BY-SA 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/37804160@N00/429058439"
+  },
+  "Imprimante photo de poche": {
+    "url": "https://live.staticflickr.com/3029/3009696492_e5582dba0c_b.jpg",
+    "creator": "DeclanTM",
+    "license": "BY 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/36006949@N00/3009696492"
+  },
+  "Tablette 10 pouces": {
+    "url": "https://live.staticflickr.com/4037/4554791832_99a88bc787_b.jpg",
+    "creator": "henribergius",
+    "license": "BY-SA 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/15087210@N00/4554791832"
+  },
+  "Lampe de bureau LED connectée": {
+    "url": "https://live.staticflickr.com/7033/6470604937_facac1c6da_b.jpg",
+    "creator": "TammiRockStar",
+    "license": "BY 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/71598304@N04/6470604937"
+  },
+  "Clavier mécanique compact": {
+    "url": "https://live.staticflickr.com/4828/31006251357_5508f788f3_b.jpg",
+    "creator": "Nebulant",
+    "license": "BY 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/47581723@N00/31006251357"
+  },
+  "Station météo connectée": {
+    "url": "https://live.staticflickr.com/3683/13823680553_0400433231_b.jpg",
+    "creator": "hazelnicholson",
+    "license": "BY 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/10515323@N08/13823680553"
+  },
+  "Radio-réveil simulateur d'aube": {
+    "url": "https://live.staticflickr.com/5203/5324798663_88c799a5a5_b.jpg",
+    "creator": "Photo Extremist",
+    "license": "BY-ND 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/27027945@N07/5324798663"
+  },
+  "Manette sans fil pour console": {
+    "url": "https://live.staticflickr.com/8390/8592762154_9ed5506e9e.jpg",
+    "creator": "LoveMyVouchers.co.uk",
+    "license": "BY 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/85216294@N05/8592762154"
+  },
+  "Casque gaming surround": {
+    "url": "https://live.staticflickr.com/7447/10963478003_18c20b5e35_b.jpg",
+    "creator": "tandemsystemsltd",
+    "license": "BY 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/109369158@N08/10963478003"
+  },
+  "Souris gaming RGB": {
+    "url": "https://live.staticflickr.com/2145/2090536915_2d3b5d91ab_b.jpg",
+    "creator": "sirexkat",
+    "license": "BY-SA 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/77158296@N00/2090536915"
+  },
+  "Tapis de souris XXL lumineux": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Zusatz_Palit_GeForce_RTX_5090_20250531_HOF4308_RAW-Export.png",
+    "creator": "PantheraLeo1359531",
+    "license": "BY 4.0",
+    "source": "wikimedia",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=166868992"
+  },
+  "Console rétro 400 jeux": {
+    "url": "https://live.staticflickr.com/3644/3295094685_b549ee53a8_b.jpg",
+    "creator": "wwarby",
+    "license": "BY 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/26782864@N00/3295094685"
+  },
+  "Volant de course pour console": {
+    "url": "https://live.staticflickr.com/19/116285101_b9e68de3d1_b.jpg",
+    "creator": "jimmyharris",
+    "license": "BY 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/50216172@N00/116285101"
+  },
+  "Chaise gaming ergonomique": {
+    "url": "https://live.staticflickr.com/5301/5895210427_e912680d46_b.jpg",
+    "creator": "thomcochrane",
+    "license": "BY 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/98725244@N00/5895210427"
+  },
+  "Lampe Pixel Art": {
+    "url": "https://live.staticflickr.com/209/474310396_bd0a5c8dfe_b.jpg",
+    "creator": "David Blaikie",
+    "license": "BY 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/12568962@N00/474310396"
+  },
+  "Lampe lune 3D": {
+    "url": "https://live.staticflickr.com/3577/3685121078_e069fe3bce_b.jpg",
+    "creator": "RaSeLaSeD - Il Pinguino",
+    "license": "BY-SA 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/26876910@N08/3685121078"
+  },
+  "Diffuseur d'huiles essentielles": {
+    "url": "https://live.staticflickr.com/1833/30228136108_d46819ac71_b.jpg",
+    "creator": "1DayReview",
+    "license": "BY 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/159770474@N08/30228136108"
+  },
+  "Cadre photo numérique": {
+    "url": "https://live.staticflickr.com/4034/4252347464_6683a20084_b.jpg",
+    "creator": "osde8info",
+    "license": "BY-SA 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/8764442@N07/4252347464"
+  },
+  "Affiche carte des étoiles personnalisée": {
+    "url": "https://live.staticflickr.com/4096/5608558104_e525a06f6a_b.jpg",
+    "creator": "Loco Steve",
+    "license": "BY 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/36989019@N08/5608558104"
+  },
+  "Bougie parfumée artisanale": {
+    "url": "https://live.staticflickr.com/3198/2657822248_844c37ceef_b.jpg",
+    "creator": "~Twon~",
+    "license": "BY 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/29534978@N00/2657822248"
+  },
+  "Plante artificielle design": {
+    "url": "https://live.staticflickr.com/4062/4474143760_59893727fc.jpg",
+    "creator": "spotreporting",
+    "license": "BY-SA 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/29792566@N08/4474143760"
+  },
+  "Guirlande lumineuse photos": {
+    "url": "https://live.staticflickr.com/7473/16050386182_8feb3bc8aa_b.jpg",
+    "creator": "Julien.Belli",
+    "license": "BY 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/125615321@N04/16050386182"
+  },
+  "Horloge murale scandinave": {
+    "url": "https://live.staticflickr.com/3177/2658021420_9d52508998_b.jpg",
+    "creator": "alexkerhead",
+    "license": "BY 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/26354629@N02/2658021420"
+  },
+  "Globe terrestre lumineux": {
+    "url": "https://live.staticflickr.com/5009/5243298500_9025383a4d.jpg",
+    "creator": "Schristia",
+    "license": "BY-SA 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/12054060@N04/5243298500"
+  },
+  "Coffret soins visage": {
+    "url": "https://live.staticflickr.com/5476/11977411936_796d4432a8_b.jpg",
+    "creator": "RoyalSiamBeauty",
+    "license": "BY 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/86552932@N03/11977411936"
+  },
+  "Palette de maquillage 40 teintes": {
+    "url": "https://live.staticflickr.com/8013/7479183466_d8553ec3b7_b.jpg",
+    "creator": "athriftymrs.com",
+    "license": "BY-SA 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/43989966@N03/7479183466"
+  },
+  "Coffret barbe et rasage": {
+    "url": "https://live.staticflickr.com/6233/7014685067_7c4b0abf43_b.jpg",
+    "creator": "MattHurst",
+    "license": "BY-SA 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/22937701@N00/7014685067"
+  },
+  "Masque LED soin du visage": {
+    "url": "https://live.staticflickr.com/65535/49069510906_8ecd6013e3.jpg",
+    "creator": "Shopping Guide 7",
+    "license": "CC0 1.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/185449710@N03/49069510906"
+  },
+  "Coffret bain moussant & sels": {
+    "url": "https://live.staticflickr.com/5476/9600140607_6c8c2ba44c.jpg",
+    "creator": "JeepersMedia",
+    "license": "BY 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/39160147@N03/9600140607"
+  },
+  "Lisseur à cheveux céramique": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Hair_straighteners_%283%29.JPG",
+    "creator": "Leomedia",
+    "license": "CC0 1.0",
+    "source": "wikimedia",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=14497939"
+  },
+  "Coffret parfum découverte": {
+    "url": "https://live.staticflickr.com/3537/3301171124_850fd70a5a_b.jpg",
+    "creator": "lissalou66",
+    "license": "BY-ND 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/12920961@N02/3301171124"
+  },
+  "Pull de Noël rigolo": {
+    "url": "https://live.staticflickr.com/4565/38855893441_84d3d1de82_b.jpg",
+    "creator": "DaPuglet",
+    "license": "BY-SA 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/43810158@N07/38855893441"
+  },
+  "Baskets blanches en cuir": {
+    "url": "https://live.staticflickr.com/1359/1469984189_902b21053b_b.jpg",
+    "creator": "joiseyshowaa",
+    "license": "BY-SA 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/30201239@N00/1469984189"
+  },
+  "Écharpe en laine douce": {
+    "url": "https://live.staticflickr.com/3153/2945014566_d8e8e71428.jpg",
+    "creator": "smittenkittenorig",
+    "license": "BY 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/83202873@N00/2945014566"
+  },
+  "Pyjama en flanelle": {
+    "url": "https://live.staticflickr.com/6169/6157405655_85f96ac328_b.jpg",
+    "creator": "lovelihood",
+    "license": "BY-SA 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/44258887@N04/6157405655"
+  },
+  "Chaussons fourrés": {
+    "url": "https://live.staticflickr.com/2193/2135049549_0a80a795db_b.jpg",
+    "creator": "A. Galassi",
+    "license": "BY-ND 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/29323801@N00/2135049549"
+  },
+  "Chaussettes fantaisie (lot de 5)": {
+    "url": "https://live.staticflickr.com/5805/21987849469_32032553ed_b.jpg",
+    "creator": "Gamma Man",
+    "license": "BY 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/51625243@N06/21987849469"
+  },
+  "Sweat à capuche oversize": {
+    "url": "https://live.staticflickr.com/2084/1988440171_b05f747417_b.jpg",
+    "creator": "jollyUK",
+    "license": "BY 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/18724406@N06/1988440171"
+  },
+  "Bonnet tricoté à pompon": {
+    "url": "https://live.staticflickr.com/3025/2939548591_594996f53f_b.jpg",
+    "creator": "Elmira College",
+    "license": "BY 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/29236410@N07/2939548591"
+  },
+  "Collier prénom personnalisé": {
+    "url": "https://live.staticflickr.com/3843/15353704215_73905018d8.jpg",
+    "creator": "ohsarahrose",
+    "license": "BY-ND 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/21692054@N00/15353704215"
+  },
+  "Bracelet gravé": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/S%C3%A9pulture_de_Teviec_Global.jpg",
+    "creator": null,
+    "license": "BY-SA 4.0",
+    "source": "wikimedia",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=11739064"
+  },
+  "Bague ajustable argent": {
+    "url": "https://live.staticflickr.com/2616/4168501069_2a246c9e44_b.jpg",
+    "creator": "Fluid Forms",
+    "license": "BY 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/49549674@N00/4168501069"
+  },
+  "Montre minimaliste": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Cadisen_C8173_automatic_wristwatch_2.jpg",
+    "creator": "Francis Flinch",
+    "license": "CC0 1.0",
+    "source": "wikimedia",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=97774133"
+  },
+  "Boucles d'oreilles perles": {
+    "url": "https://live.staticflickr.com/2863/9416476074_8549412f52_b.jpg",
+    "creator": "Steve Corey",
+    "license": "BY-ND 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/22016744@N06/9416476074"
+  },
+  "Bracelets de couple aimantés": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/New_model_bracelet_design%2C_couples_bracelet_design%2C_simple_and_elegant_bracelet.jpg",
+    "creator": "Gayu Subramani",
+    "license": "BY 4.0",
+    "source": "wikimedia",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=176326877"
+  },
+  "Boîte à bijoux de voyage": {
+    "url": "https://live.staticflickr.com/7168/6790805887_0dfb1fd85b_b.jpg",
+    "creator": "NatalieMaynor",
+    "license": "BY 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/93178668@N00/6790805887"
+  },
+  "Tapis de yoga antidérapant": {
+    "url": "https://live.staticflickr.com/3570/3286289446_51157914b2_b.jpg",
+    "creator": "Bekathwia",
+    "license": "BY-SA 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/23243094@N00/3286289446"
+  },
+  "Pistolet de massage musculaire": {
+    "url": "https://live.staticflickr.com/65535/49876778672_36fd952ea0_b.jpg",
+    "creator": "TheBetterDay",
+    "license": "BY-ND 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/94977883@N08/49876778672"
+  },
+  "Gourde isotherme inox": {
+    "url": "https://live.staticflickr.com/4063/4715448785_14a4b7e379_b.jpg",
+    "creator": "aMichiganMom",
+    "license": "BY 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/11172002@N05/4715448785"
+  },
+  "Corde à sauter connectée": {
+    "url": "https://live.staticflickr.com/3319/3451927303_a992b38ef8_b.jpg",
+    "creator": "Beverly & Pack",
+    "license": "BY 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/10101046@N06/3451927303"
+  },
+  "Haltères réglables": {
+    "url": "https://live.staticflickr.com/3270/2849545766_2b560d9b65_b.jpg",
+    "creator": "WilsonB",
+    "license": "BY-SA 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/27504933@N00/2849545766"
+  },
+  "Sac de sport imperméable": {
+    "url": "https://live.staticflickr.com/264/20218353110_6f93ce318a_b.jpg",
+    "creator": "Jose C Silva",
+    "license": "BY 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/61676142@N00/20218353110"
+  },
+  "Lampe frontale rechargeable": {
+    "url": "https://live.staticflickr.com/4099/4878866808_f966c444fb.jpg",
+    "creator": "Poster Boy NYC",
+    "license": "BY 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/26296445@N05/4878866808"
+  },
+  "Trottinette électrique": {
+    "url": "https://live.staticflickr.com/65535/52429980565_a178b49eda_b.jpg",
+    "creator": "Phillip Pessar",
+    "license": "BY 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/25955895@N03/52429980565"
+  },
+  "Friteuse sans huile 5 L": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Air_Fryer_5458.jpg",
+    "creator": "Ashley Pomeroy",
+    "license": "BY 4.0",
+    "source": "wikimedia",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=157132048"
+  },
+  "Machine à café à capsules": {
+    "url": "https://live.staticflickr.com/1531/25447745953_0c7fd154f1_b.jpg",
+    "creator": "serbosca",
+    "license": "BY 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/131261968@N05/25447745953"
+  },
+  "Blender chauffant": {
+    "url": "https://live.staticflickr.com/2060/1791683036_97bc35cfe4_b.jpg",
+    "creator": "gruntzooki",
+    "license": "BY-SA 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/37996580417@N01/1791683036"
+  },
+  "Coffret épices du monde": {
+    "url": "https://live.staticflickr.com/3/4310528_7818c894b0_b.jpg",
+    "creator": "rightee",
+    "license": "BY 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/95172615@N00/4310528"
+  },
+  "Kit à cocktails 12 pièces": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Cocktail_shaker_set.JPG",
+    "creator": null,
+    "license": "BY-SA 3.0",
+    "source": "wikimedia",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=1723201"
+  },
+  "Machine à pop-corn rétro": {
+    "url": "https://live.staticflickr.com/3765/10604422184_6d9e1b40f3_b.jpg",
+    "creator": "liftarn",
+    "license": "BY-SA 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/8543480@N06/10604422184"
+  },
+  "Couteau de chef japonais": {
+    "url": "https://live.staticflickr.com/3342/3489891589_957dd6f92a_b.jpg",
+    "creator": "avlxyz",
+    "license": "BY-SA 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/10559879@N00/3489891589"
+  },
+  "Gaufrier double": {
+    "url": "https://live.staticflickr.com/1281/755118369_50ea9450f1_b.jpg",
+    "creator": "wEnDaLicious",
+    "license": "BY-ND 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/25597828@N00/755118369"
+  },
+  "Mug chauffant connecté": {
+    "url": "https://live.staticflickr.com/8028/7106383471_8eabb5aafc_b.jpg",
+    "creator": "Steve A Johnson",
+    "license": "BY 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/14529257@N03/7106383471"
+  },
+  "Coffret thés de Noël": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Tea_box_hg.jpg",
+    "creator": "Hannes Grobe 04:56, 25 July 2006 (UTC)",
+    "license": "BY-SA 2.5",
+    "source": "wikimedia",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=930979"
+  },
+  "Fontaine à chocolat": {
+    "url": "https://live.staticflickr.com/36/75003522_6d8616b895_b.jpg",
+    "creator": "Kim Scarborough",
+    "license": "BY-SA 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/97321205@N00/75003522"
+  },
+  "Planche à découper personnalisée": {
+    "url": "https://live.staticflickr.com/3365/3622467023_e30a11cd69_b.jpg",
+    "creator": "burgundavia",
+    "license": "BY-SA 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/7393803@N03/3622467023"
+  },
+  "Plaid polaire XXL": {
+    "url": "https://live.staticflickr.com/2/1444506_795548e143_b.jpg",
+    "creator": "Aine D",
+    "license": "BY-SA 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/48600087038@N01/1444506"
+  },
+  "Couverture chauffante": {
+    "url": "https://live.staticflickr.com/87/282246695_3bb923e52d_b.jpg",
+    "creator": "Muffet",
+    "license": "BY 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/53133240@N00/282246695"
+  },
+  "Aspirateur robot": {
+    "url": "https://live.staticflickr.com/55/176405578_af036446cf_b.jpg",
+    "creator": "Kai Hendry",
+    "license": "BY 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/16105436@N00/176405578"
+  },
+  "Parure de lit en lin": {
+    "url": "https://live.staticflickr.com/3183/2945402239_fb99ecffec_b.jpg",
+    "creator": "DesignFolly.com",
+    "license": "BY-SA 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/9243453@N02/2945402239"
+  },
+  "Coussin chauffant relaxant": {
+    "url": "https://live.staticflickr.com/3566/3489877594_16c7d9cb42_b.jpg",
+    "creator": "curtainsbyjoanne",
+    "license": "BY 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/38009628@N08/3489877594"
+  },
+  "Coffret outils multifonction": {
+    "url": "https://live.staticflickr.com/4659/26093095008_8a4d7b2564_b.jpg",
+    "creator": "wbaiv",
+    "license": "BY-SA 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/9998127@N06/26093095008"
+  },
+  "Arbre à chat compact": {
+    "url": "https://live.staticflickr.com/5072/5871321315_a36b8ff9f1_b.jpg",
+    "creator": "EBKauai",
+    "license": "BY 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/13470115@N08/5871321315"
+  },
+  "Jouet interactif pour chien": {
+    "url": "https://live.staticflickr.com/1324/709087947_3de4170b4e_b.jpg",
+    "creator": "jencu",
+    "license": "BY 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/10581108@N00/709087947"
+  },
+  "Coussin apaisant pour animaux": {
+    "url": "https://live.staticflickr.com/4066/4659823274_2570f42399_b.jpg",
+    "creator": "The Sean & Lauren Spectacular",
+    "license": "BY 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/50230758@N03/4659823274"
+  },
+  "Médaille personnalisée pour chien": {
+    "url": "https://live.staticflickr.com/5266/5635134871_965a9cda2e_b.jpg",
+    "creator": "katerha",
+    "license": "BY 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/8489692@N03/5635134871"
+  },
+  "Kit peinture par numéros": {
+    "url": "https://live.staticflickr.com/5298/5390250899_8ac9a24a96_b.jpg",
+    "creator": "dollen",
+    "license": "BY-ND 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/39804614253@N01/5390250899"
+  },
+  "Puzzle 1000 pièces paysage": {
+    "url": "https://live.staticflickr.com/2135/2248426467_2c19594278.jpg",
+    "creator": "uhuru1701",
+    "license": "BY-SA 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/7540965@N05/2248426467"
+  },
+  "Jeu de société d'ambiance": {
+    "url": "https://live.staticflickr.com/3886/14837134351_a2ecf9e564_b.jpg",
+    "creator": "Archives New Zealand",
+    "license": "BY 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/35759981@N08/14837134351"
+  },
+  "Escape game en boîte": {
+    "url": "https://live.staticflickr.com/2324/2149541542_a58f2c2a72_b.jpg",
+    "creator": "Zanastardust",
+    "license": "BY 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/49503201503@N01/2149541542"
+  },
+  "Kit de broderie débutant": {
+    "url": "https://live.staticflickr.com/7332/11789924393_ce69f120de_b.jpg",
+    "creator": "Hey Paul Studios",
+    "license": "BY 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/45257015@N03/11789924393"
+  },
+  "Coffret Lego-compatible architecture": {
+    "url": "https://live.staticflickr.com/54/113362695_0adc7003a5_b.jpg",
+    "creator": "bonstormer",
+    "license": "BY 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/99932642@N00/113362695"
+  },
+  "Télescope débutant": {
+    "url": "https://live.staticflickr.com/65535/52200893526_1bb9e3ee03.jpg",
+    "creator": "James Webb Space Telescope",
+    "license": "BY 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/50785054@N03/52200893526"
+  },
+  "Kit de culture de champignons": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Mushroom_growing_kit%2C_BTTR_Ventures.jpg",
+    "creator": "Ashstar01",
+    "license": "BY-SA 3.0",
+    "source": "wikimedia",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=18014709"
+  },
+  "Ukulélé soprano": {
+    "url": "https://live.staticflickr.com/5335/31215646962_c3bd19de64_b.jpg",
+    "creator": "Joshua Tree National Park",
+    "license": "PDM 1.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/115357548@N08/31215646962"
+  },
+  "Carnet de voyage à remplir": {
+    "url": "https://live.staticflickr.com/4003/4268806371_e35c37b592.jpg",
+    "creator": "koalazymonkey",
+    "license": "BY-ND 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/9544998@N04/4268806371"
+  },
+  "Livre « 100 dates à faire en couple »": {
+    "url": "https://live.staticflickr.com/2855/9770215992_c1c0bd9e89_b.jpg",
+    "creator": "zeevveez",
+    "license": "BY 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/29001414@N00/9770215992"
+  },
+  "Peluche géante": {
+    "url": "https://live.staticflickr.com/7427/14004810757_378abc9319_b.jpg",
+    "creator": "simpleinsomnia",
+    "license": "BY 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/95329455@N02/14004810757"
+  },
+  "Robot éducatif à coder": {
+    "url": "https://live.staticflickr.com/8358/8283596989_b28ca414b2.jpg",
+    "creator": "Rumtopf",
+    "license": "BY-SA 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/8190411@N07/8283596989"
+  },
+  "Kit slime & paillettes": {
+    "url": "https://live.staticflickr.com/65535/48349890952_1f5c3435aa_b.jpg",
+    "creator": "Rachel Swallows (Core by Rachel Swallows)",
+    "license": "BY-ND 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/34439842@N04/48349890952"
+  },
+  "Calendrier de l'Avent gourmand": {
+    "url": "https://live.staticflickr.com/30/68071698_beecfd9282_b.jpg",
+    "creator": "aesop",
+    "license": "BY-SA 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/99861378@N00/68071698"
+  },
+  "Mini-réfrigérateur de bureau": {
+    "url": "https://live.staticflickr.com/3291/3288191077_cb4840fa53_b.jpg",
+    "creator": "Vox Efx",
+    "license": "BY 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/39096030@N00/3288191077"
+  },
+  "Porte-clés localisateur Bluetooth": {
+    "url": "https://live.staticflickr.com/5327/30493394390_cffbaa45d2_b.jpg",
+    "creator": "john bonham2",
+    "license": "BY-SA 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/95205391@N05/30493394390"
+  },
+  "Lampe à lave": {
+    "url": "https://live.staticflickr.com/3896/14367791348_9551ee20fe_b.jpg",
+    "creator": "Sam Droege",
+    "license": "PDM 1.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/54563451@N08/14367791348"
+  },
+  "Distributeur de bonbons rétro": {
+    "url": "https://live.staticflickr.com/5610/15342058858_0462ae80d4_b.jpg",
+    "creator": "kohlmann.sascha",
+    "license": "BY-SA 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/96323831@N06/15342058858"
+  },
+  "Réveil qui s'enfuit": {
+    "url": "https://live.staticflickr.com/4030/4469802598_b822eb553f_b.jpg",
+    "creator": "matsuyuki",
+    "license": "BY-SA 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/12173213@N00/4469802598"
+  },
+  "Boule à neige personnalisée": {
+    "url": "https://live.staticflickr.com/3497/3187670861_b8b294b3f3_b.jpg",
+    "creator": "bluebirdsandteapots",
+    "license": "BY-SA 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/7374469@N02/3187670861"
+  },
+  "Hand spinner lumineux": {
+    "url": "https://live.staticflickr.com/4276/34647464451_aced8a3b75_b.jpg",
+    "creator": "dluders",
+    "license": "BY-SA 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/42988571@N08/34647464451"
+  },
+  "Ventilateur USB de bureau": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/USB_fans_1.jpg",
+    "creator": "ΒΟΥ",
+    "license": "BY-SA 3.0",
+    "source": "wikimedia",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=20695331"
+  },
+  "Stylo 3D": {
+    "url": "https://live.staticflickr.com/65535/48494483771_2ba58d3802_b.jpg",
+    "creator": "Ivan Radic",
+    "license": "BY 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/26344495@N05/48494483771"
+  },
+  "Mini aspirateur de bureau": {
+    "url": "https://live.staticflickr.com/2304/2047694999_4c319a154d_b.jpg",
+    "creator": "Phil and Pam",
+    "license": "BY 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/33987777@N00/2047694999"
+  },
+  "Gobelet qui change de couleur": {
+    "url": "https://live.staticflickr.com/8322/8003080024_42f13a1b39_b.jpg",
+    "creator": "KishR",
+    "license": "BY 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/15541165@N06/8003080024"
+  },
+  "Portefeuille anti-RFID": {
+    "url": "https://live.staticflickr.com/3685/11823322314_4d62d36e9a_b.jpg",
+    "creator": "Incase.",
+    "license": "BY 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/62021300@N00/11823322314"
+  },
+  "Sac à main bandoulière": {
+    "url": "https://live.staticflickr.com/3062/2649113959_aedd712952_b.jpg",
+    "creator": "MShades",
+    "license": "BY 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/23054755@N00/2649113959"
+  },
+  "Trousse de toilette en cuir": {
+    "url": "https://live.staticflickr.com/8109/8582642127_8c1fe83c38_b.jpg",
+    "creator": "AstroSamantha",
+    "license": "BY 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/65541944@N07/8582642127"
+  },
+  "Porte-cartes gravé": {
+    "url": "https://live.staticflickr.com/4078/4909676061_722b66d4bc_b.jpg",
+    "creator": "KJGarbutt",
+    "license": "BY 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/25187937@N05/4909676061"
+  },
+  "Parapluie inversé": {
+    "url": "https://live.staticflickr.com/7020/6450761035_81e6837bf4_b.jpg",
+    "creator": "princedd",
+    "license": "BY 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/34226407@N04/6450761035"
+  },
+  "Coque de téléphone personnalisée": {
+    "url": "https://live.staticflickr.com/8031/7937955100_20426c348c_b.jpg",
+    "creator": "shankar s.",
+    "license": "BY 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/77742560@N06/7937955100"
+  },
+  "Gants tactiles hiver": {
+    "url": "https://live.staticflickr.com/1105/1427343271_467e15fdd3.jpg",
+    "creator": "the Italian voice",
+    "license": "BY 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/77476789@N00/1427343271"
+  },
+  "Étiquettes bagage cuir (lot de 2)": {
+    "url": "https://live.staticflickr.com/6080/6039325977_7912ac4f93.jpg",
+    "creator": "Reg Natarajan",
+    "license": "BY 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/61266278@N00/6039325977"
+  },
+  "Brosse soufflante 3-en-1": {
+    "url": "https://live.staticflickr.com/8504/8323691689_c33e707012_b.jpg",
+    "creator": "1950sUnlimited",
+    "license": "BY 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/28761247@N04/8323691689"
+  },
+  "Fontaine à eau pour chat": {
+    "url": "https://live.staticflickr.com/16/22194990_8c7c915ace_b.jpg",
+    "creator": "pelican",
+    "license": "BY-SA 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/85936780@N00/22194990"
+  },
+  "Peignoir moelleux": {
+    "url": "https://live.staticflickr.com/4102/4873003208_af23db61f2_b.jpg",
+    "creator": "nerissa's ring",
+    "license": "BY 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/21524179@N08/4873003208"
+  },
+  "Lunettes de soleil polarisées": {
+    "url": "https://live.staticflickr.com/5005/5296604385_2a9f3b1d54_b.jpg",
+    "creator": "malcolm.debono",
+    "license": "BY-ND 2.0",
+    "source": "flickr",
+    "page": "https://www.flickr.com/photos/48211788@N03/5296604385"
+  }
+}

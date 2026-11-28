@@ -1,0 +1,22 @@
+# Configuration Render (Blueprint) : https://render.com/docs/blueprint-spec
+# Offre gratuite : le service s'endort après ~15 min sans visite et le disque n'est pas conservé
+# (la base démo SQLite est recréée automatiquement à chaque démarrage).
+services:
+  - type: web
+    name: gifthunter
+    runtime: node
+    plan: free
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    healthCheckPath: /robots.txt
+    envVars:
+      - key: ADMIN_PASSWORD
+        sync: false # à saisir dans Render lors de la création
+      - key: ADMIN_SECRET
+        generateValue: true
+      - key: NEXT_PUBLIC_SITE_URL
+        sync: false # ex. https://gifthunter.onrender.com
+      - key: DEMO_MODE
+        value: "true"
+      - key: NEXT_TELEMETRY_DISABLED
+        value: "1"
