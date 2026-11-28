@@ -163,8 +163,8 @@ export function GiftLists({ initialUrl }: { initialUrl?: string }) {
 
       <p className="text-xs leading-relaxed text-brand-900/50">
         Le prix et la disponibilité affichés pour un lien sont lus sur la page de la boutique au moment du relevé (date indiquée) : ils peuvent changer à tout moment. Vérifiez toujours sur le site
-        du marchand avant d&apos;acheter. Certaines boutiques bloquent la lecture automatique de leurs pages : le prix n&apos;est alors pas affiché. Vos listes sont enregistrées uniquement dans ce
-        navigateur.
+        du marchand avant d&apos;acheter. Certaines boutiques bloquent la lecture automatique de leurs pages : le prix n&apos;est alors pas affiché. Sans compte, vos listes restent dans ce navigateur ;{" "}
+        <Link href="/connexion?next=/listes" className="underline">connectez-vous</Link> pour les retrouver sur tous vos appareils.
       </p>
     </div>
   );
