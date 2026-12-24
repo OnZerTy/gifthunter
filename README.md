@@ -72,3 +72,9 @@ Lisez les conditions de chaque programme (affichage des prix, fraîcheur des don
 2. Définir `ADMIN_PASSWORD`, `ADMIN_SECRET`, `CRON_SECRET`, `NEXT_PUBLIC_SITE_URL`.
 3. Hébergement avec disque persistant pour SQLite (VPS, Railway, Fly.io…). Pour des centaines de milliers d'offres ou plusieurs instances, migrer vers PostgreSQL : le schéma (`src/lib/db.ts`) est portable et les requêtes sont isolées dans `src/lib/repo.ts`.
 4. Compléter les mentions légales et la page données personnelles.
+
+## Contribuer et licence
+
+Les contributions sont les bienvenues : voir [CONTRIBUTING.md](CONTRIBUTING.md).
+
+Le code est publié sous [licence MIT](LICENSE). Les photos du catalogue de démonstration viennent d'Openverse et gardent leur propre licence, indiquée dans `src/lib/connectors/demo-images.json`. Les noms et marques des boutiques appartiennent à leurs propriétaires.
